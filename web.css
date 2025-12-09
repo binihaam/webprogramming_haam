@@ -1,0 +1,281 @@
+.box {
+  width: 1000px;
+  height: 600px;
+  background: rgb(235 235 235);
+  position: absolute;
+  top: 82px;
+  left: 220px;
+}
+
+.theday {
+  height: 1500px;
+  position: absolute;
+  fill: white;
+  stroke: white;
+  top: -200px;
+  left: 135px;
+  opacity: 0;
+  z-index: 1;
+  animation: fadeout2 10s;
+}
+
+@keyframes fadeout2 {
+  0% {
+    opacity: 0;
+    z-index: 99;
+  }
+  30% {
+    opacity: 1;
+    z-index: 99;
+  }
+  40% {
+    opacity: 1;
+    z-index: 99;
+  }
+  60% {
+    opacity: 0.6;
+    z-index: 99;
+  }
+  75% {
+    opacity: 0.3;
+    z-index: 99;
+  }
+  90% {
+    opacity: 0.1;
+    z-index: 99;
+  }
+  100% {
+    opacity: 0;
+    z-index: 1;
+  }
+}
+
+.box2 {
+  width: 1000px;
+  height: 600px;
+  background: #d72727;
+  position: absolute;
+  top: 82px;
+  left: 220px;
+  opacity: 0;
+  z-index: 1;
+  animation: fadeout 10s;
+}
+
+@keyframes fadeout {
+  0% {
+    opacity: 1;
+    z-index: 98;
+  }
+  90% {
+    opacity: 1;
+    z-index: 98;
+  }
+  100% {
+    opacity: 0;
+    z-index: 1;
+  }
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.person {
+  width: 480px;
+  height: auto;
+  position: absolute;
+  top: 82px;
+  left: 480px;
+  z-index: 10;
+}
+/*여기부터 반짝이&클릭요소*/
+
+.eyeL {
+  width: 19px;
+  height: auto;
+  position: absolute;
+  top: 196px;
+  left: 673px;
+  z-index: 20;
+  opacity: 0.01;
+  animation: blink 14s;
+}
+.eyeL:hover {
+  opacity: 0.4;
+}
+
+.eyeR {
+  width: 19px;
+  height: auto;
+  position: absolute;
+  top: 191px;
+  left: 720px;
+  z-index: 20;
+  opacity: 0.01;
+  animation: blink 14s;
+}
+.eyeR:hover {
+  opacity: 0.4;
+}
+
+.hands {
+  width: 125px;
+  height: auto;
+  position: absolute;
+  top: 628px;
+  left: 654px;
+  z-index: 20;
+  opacity: 0.01;
+  animation: blink 14s;
+}
+.hands:hover {
+  opacity: 0.4;
+}
+
+.lip {
+  width: 30px;
+  height: auto;
+  position: absolute;
+  top: 236px;
+  left: 697px;
+  z-index: 20;
+  opacity: 0.01;
+  animation: blink 14s;
+}
+.lip:hover {
+  opacity: 0.4;
+}
+
+.tie {
+  width: 36px;
+  height: auto;
+  position: absolute;
+  top: 299px;
+  left: 701px;
+  z-index: 20;
+  opacity: 0.01;
+  animation: blink 14s;
+}
+.tie:hover {
+  opacity: 0.4;
+}
+
+@keyframes blink {
+  0% {
+    opacity: 0.01;
+  }
+  60% {
+    opacity: 0.01;
+  }
+  75% {
+    opacity: 0.4;
+  }
+  100% {
+    opacity: 0.01;
+  }
+}
+
+/*여기부터 추가 이미지*/
+
+.cctv {
+  display: none;
+  position: absolute;
+  top: 329px;
+  left: 85px;
+  width: 150px;
+  z-index: 32;
+}
+.city {
+  display: none;
+  position: absolute;
+  top: 390px;
+  left: 160px;
+  width: 290px;
+  z-index: 30;
+}
+.eye {
+  display: none;
+  position: absolute;
+  top: 53px;
+  left: 482px;
+  width: 180px;
+  z-index: 30;
+  transform: rotate(-90deg);
+}
+.mouse {
+  display: none;
+  position: absolute;
+  top: 160px;
+  left: 335px;
+  width: 175px;
+  z-index: 30;
+}
+.red {
+  display: none;
+  position: absolute;
+  top: 46px;
+  left: 980px;
+  width: 185px;
+  z-index: 30;
+}
+.redcctv {
+  display: none;
+  position: absolute;
+  top: 268px;
+  left: 895px;
+  width: 160px;
+  z-index: 32;
+}
+.xray {
+  display: none;
+  position: absolute;
+  top: 420px;
+  left: 1170px;
+  width: 165px;
+  z-index: 30;
+}
+
+/*타이핑*/
+
+.nameE {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 60px;
+  color: black;
+  position: absolute;
+  top: 10px;
+  left: 116px;
+}
+.E {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 19px;
+  color: black;
+  font-weight: lighter;
+  position: absolute;
+  top: 23px;
+  left: 318px;
+  line-height: 18px;
+}
+.nameK {
+  font-family: "taebaek", sans-serif;
+  font-size: 60px;
+  font-weight: 500;
+  font-style: normal;
+  color: black;
+  position: absolute;
+  top: 690px;
+  left: 1155px;
+  letter-spacing: 5px;
+}
+
+.K {
+  font-size: 18px;
+  color: black;
+  position: absolute;
+  top: 690px;
+  left: 1005px;
+  text-align: right;
+  letter-spacing: 0.5px;
+  line-height: 20px;
+}
